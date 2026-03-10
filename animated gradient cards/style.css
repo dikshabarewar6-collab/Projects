@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(130deg, #7f7fff, #ff6ec7, #ffa07a);
+    background-size: 300% 300%;
+    animation: bgMove 10s infinite alternate;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    color: white;
+}
+
+@keyframes bgMove{
+    0% {background-position: left;}
+    100% {background-position: right;}
+}
+
+.title{
+    margin-bottom: 30px;
+    font-size: 35px;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.container{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card{
+    width: 260px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    border: 2px solid rgba(255,255,255,0.4);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    text-align: center;
+    color: white;
+    transition: 0.4s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before{
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(130deg, #ff00ff, #00ffff, #ffea00);
+    animation: rotate 5s linear infinite;
+    z-index: -1;
+    opacity: 0.3;
+}
+
+@keyframes rotate{
+    0% {transform: rotate(0deg);}
+    100% {transform: rotate(360deg);}
+}
+
+.card:hover{
+    transform: scale(1.1);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}

@@ -1,0 +1,136 @@
+  /* ------- BASIC RESET ------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #a8c0ff, #3f2b96);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* ------- NAVBAR ------- */
+.top-nav {
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+/* ------- HERO SECTION ------- */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 120px 50px 50px;
+  min-height: 100vh;
+}
+
+/* Left side text */
+.hero-content {
+  max-width: 450px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.primary-btn {
+  background: #ffffff;
+  color: #3f2b96;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.4);
+}
+
+.primary-btn:hover {
+  transform: scale(1.07);
+}
+
+/* ------- INFO CARDS ------- */
+.info-cards {
+  display: flex;
+  gap: 25px;
+}
+
+.card {
+  background: #ffffff;
+  color: #333;
+  padding: 20px;
+  border-radius: 18px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+}
+
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  background: #dfe4ff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.7rem;
+  margin: 0 auto 10px;
+}
+
+/* ------- RESPONSIVE DESIGN FOR MOBILE ------- */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 120px 20px 40px;
+  }
+
+  .info-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 80%;
+  }
+
+  .nav-links {
+    display: none; /* mobile me hide kar diya for simplicity */
+  }
+}

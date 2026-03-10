@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f2f2f2;
+    transition: 0.4s;
+}
+
+/* Card Style */
+.card {
+    padding: 25px;
+    width: 330px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    background: white;
+    transition: 0.4s;
+}
+
+.card h2 {
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+button {
+    width: 180px;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Dark Mode */
+.dark {
+    background: #1a1a1a;
+    color: white;
+}
+
+.dark .card {
+    background: #2c2c2c;
+    box-shadow: 0 4px 20px rgba(255,255,255,0.1);
+}
+
+/* Color Code Text */
+.color-code {
+    margin-top: 15px;
+    font-size: 18px;
+}
